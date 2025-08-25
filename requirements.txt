@@ -1,0 +1,57 @@
+python-telegram-bot>=20.0
+openai>=1.0.0
+langgraph
+langchain
+langchain-openai
+python-dotenv
+langgraph-sdk
+beautifulsoup4
+gspread
+langsmith
+rapidfuzz
+requests
+summa
+python-telegram-bot>=20.0
+langchain-openai>=0.1.0
+langgraph>=0.0.30
+langgraph-sdk>=0.0.2
+python-dotenv>=0.21.0
+tiktoken>=0.5.0
+langchain-core
+telegram
+langchain>=0.1.0
+langserve>=0.0.50
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+langchain_openai>=0.1.0 # Так как вы используете ChatOpenAI
+langgraph>=0.0.30     # Так как вы используете StateGraph
+python-dotenv>=0.21.0 # Для загрузки .env файлов (уже есть в вашем проекте)
+tiktoken>=0.5.0       # Часто используется LangChain (уже есть в вашем проекте)
+sse_starlette>=1.0.0
+typing-extensions
+langgraph
+networkx
+oauth2client
+feedparser
+newspaper3k
+gensim
+langdetect
+nltk
+scikit-learn
+spacy
+beautifulsoup4
+gensim
+gspread
+langdetect
+nltk
+scikit-learn
+spacy
+vaderSentiment
+beautifulsoup4
+gensim
+gspread
+langdetect
+nltk
+scikit-learn
+spacy
+vaderSentiment
